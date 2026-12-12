@@ -108,3 +108,15 @@ else
 {
     Console.WriteLine($"Первый индекс: {FindIndex(scores, target)}");
 }
+
+
+
+
+
+
+double CalculateAverage(int[] numbers)
+{
+    return (double)SumArray(numbers) / numbers.Length;
+}
+int[] values = { 1, 2 };
+Console.WriteLine(CalculateAverage(values));
